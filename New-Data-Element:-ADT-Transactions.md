@@ -50,8 +50,6 @@ OMOP sites will use the [VISIT_ DETAIL](https://ohdsi.github.io/CommonDataModel/
 * ED maps to OMOP concept ID 8870 "Emergency Room - Hospital"
 * OMOP concept ID 8717 "Inpatient Hospital" is to be used as the default classification if the ADT transaction is not one of the above. 
 
-To provide this data element, adjust your ETL to capture ADT transactions, and use those data to fill in a VISIT_DETAIL row as shown below. (Fields not shown in the example are not required for N3C and may be _null_.) Please place the source value in the VISIT_DETAIL_SOURCE_VALUE field. Note that these visits should also appear in your VISIT_OCCURRENCE table.
-
 _VISIT_DETAIL Template for ADT Transactions_
 
 
