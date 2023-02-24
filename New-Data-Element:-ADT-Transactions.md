@@ -79,7 +79,7 @@ _VISIT_DETAIL Template for ADT Transactions_
    </td>
    <td>{FK to visit_occurrence}
    </td>
-   <td>{patient attached to the visit}
+   <td>{patient}
    </td>
    <td>{Relevant OMOP code}
    </td>
