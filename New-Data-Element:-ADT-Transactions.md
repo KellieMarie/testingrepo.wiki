@@ -1,3 +1,4 @@
+# Overview <a name="overview"></a>
 **What are ADT Transactions?**
 
 ADT Transactions encompass any event, transition, or change in a patient’s location, department, level of service, or accommodation that would be recorded in a Health System’s Admission, Discharge, and Transfer hospital information system. ADT Transactions are recorded when a patient presents to a health care system, and tracked during a patient’s stay until departure. 
