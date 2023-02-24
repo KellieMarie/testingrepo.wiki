@@ -8,9 +8,6 @@ ADT Transactions encompass any event, transition, or change in a patient’s loc
 
 Researchers investigating outcomes for hospitalized COVID patients need more granular data on patient movement within a visit than is currently available in CDMs. Of highest interest are ADT transactions related to the Emergency Department and Intensive Care Units. 
 
-**What sites should implement this?**
-
-Sites with inpatient data who have the ability to add ADT transaction data to their CDM. 
 
 **Scope and Description**
 
