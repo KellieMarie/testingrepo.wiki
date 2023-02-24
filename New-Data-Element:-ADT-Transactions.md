@@ -77,11 +77,11 @@ _VISIT_DETAIL Template for ADT Transactions_
    </td>
    <td>{datetime end of ADT record}
    </td>
-   <td>{FK to visit_occurrence record of the encompassing visit }
+   <td>{FK to visit_occurrence}
    </td>
    <td>{patient attached to the visit}
    </td>
-   <td>{Relevant OMOP code as described above}
+   <td>{Relevant OMOP code}
    </td>
    <td>{verbatim source data} 
    </td>
