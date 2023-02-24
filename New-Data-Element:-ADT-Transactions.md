@@ -40,11 +40,11 @@ Though specifics vary by data model, the following apply to all sites completing
 
 * ADT transaction data does not require changes to your visit occurrence/encounter tables. 
 * ADT transaction data must be mapped one of three designated codes to represent ICU, Emergency Department, and all other inpatient transactions. 
-* Sites should include raw/source values in the appropriate fields in their CDM. These fields will be used for validation and harmonization purposes and will not be exposed to end users in the N3C Enclave. 
+* Sites should include raw/source values in the appropriate fields in their CDM.
 
 ## OMOP <a name="omop"></a>
 
-OMOP sites will use the [VISIT_ DETAIL](https://ohdsi.github.io/CommonDataModel/cdm53.html#VISIT_DETAIL) table to store this information. For  VISIT_DETAIL_CONCEPT_ID, sites are asked to map their data as follows: 
+OMOP sites will use the [VISIT_ DETAIL](https://ohdsi.github.io/CommonDataModel/cdm53.html#VISIT_DETAIL) table. For  VISIT_DETAIL_CONCEPT_ID, sites are asked to map their data as follows: 
 
 * ICU maps to OMOP concept ID 581379 "Inpatient Critical Care Facility"
 * ED maps to OMOP concept ID 8870 "Emergency Room - Hospital"
